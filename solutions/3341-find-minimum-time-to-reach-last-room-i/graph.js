@@ -1,6 +1,6 @@
 /*
  * @title: Graph
- * @time: O(n)
+ * @time:  O(n²)
  * @space: O(n)
  */
 
