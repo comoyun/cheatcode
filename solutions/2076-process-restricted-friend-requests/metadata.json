@@ -1,0 +1,10 @@
+{
+  "id": 2198,
+  "title": "Process Restricted Friend Requests",
+  "difficulty": "Hard",
+  "link": "https://leetcode.com/problems/process-restricted-friend-requests/",
+  "tags": [
+    "union-find",
+    "graph"
+  ]
+}
