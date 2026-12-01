@@ -1,0 +1,16 @@
+{
+  "id": 1307,
+  "title": "Ugly Number III",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/ugly-number-iii/",
+  "tags": [
+    "math",
+    "binary-search",
+    "combinatorics",
+    "number-theory",
+    "least-common-multiple",
+    "euclidean-algorithm",
+    "greatest-common-divisor",
+    "inclusion-exclusion-principle"
+  ]
+}
