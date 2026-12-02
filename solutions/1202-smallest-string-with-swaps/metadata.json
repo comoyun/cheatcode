@@ -1,0 +1,15 @@
+{
+  "id": 1308,
+  "title": "Smallest String With Swaps",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/smallest-string-with-swaps/",
+  "tags": [
+    "array",
+    "hash-table",
+    "string",
+    "depth-first-search",
+    "breadth-first-search",
+    "union-find",
+    "sorting"
+  ]
+}
