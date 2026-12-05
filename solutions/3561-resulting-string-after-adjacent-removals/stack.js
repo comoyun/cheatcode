@@ -7,7 +7,6 @@
  */
 const resultingString = s => {
     const stack = [];
-
     const getIdx = char => char.charCodeAt(0) - 97;
 
     for (let i = 0; i < s.length; i++) {
