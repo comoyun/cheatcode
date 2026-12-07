@@ -1,0 +1,11 @@
+{
+  "id": 2191,
+  "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+  "tags": [
+    "string",
+    "dynamic-programming",
+    "greedy"
+  ]
+}
