@@ -1,0 +1,10 @@
+{
+  "id": 2342,
+  "title": "Minimum Average Difference",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/minimum-average-difference/",
+  "tags": [
+    "array",
+    "prefix-sum"
+  ]
+}
