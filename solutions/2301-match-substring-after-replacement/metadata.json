@@ -1,0 +1,12 @@
+{
+  "id": 2393,
+  "title": "Match Substring After Replacement",
+  "difficulty": "Hard",
+  "link": "https://leetcode.com/problems/match-substring-after-replacement/",
+  "tags": [
+    "array",
+    "hash-table",
+    "string",
+    "string-matching"
+  ]
+}
