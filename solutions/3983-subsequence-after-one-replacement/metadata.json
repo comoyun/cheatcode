@@ -1,0 +1,10 @@
+{
+  "id": 4346,
+  "title": "Subsequence After One Replacement",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+  "tags": [
+    "two-pointers",
+    "string"
+  ]
+}
