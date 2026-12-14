@@ -1,0 +1,11 @@
+{
+  "id": 2193,
+  "title": "Count Fertile Pyramids in a Land",
+  "difficulty": "Hard",
+  "link": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+  "tags": [
+    "array",
+    "dynamic-programming",
+    "matrix"
+  ]
+}
