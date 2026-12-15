@@ -1,0 +1,12 @@
+{
+  "id": 2103,
+  "title": "Find All Groups of Farmland",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+  "tags": [
+    "array",
+    "depth-first-search",
+    "breadth-first-search",
+    "matrix"
+  ]
+}
