@@ -1,0 +1,10 @@
+{
+  "id": 4230,
+  "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+  "tags": [
+    "array",
+    "enumeration"
+  ]
+}
