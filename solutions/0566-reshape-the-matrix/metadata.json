@@ -1,0 +1,11 @@
+{
+  "id": 566,
+  "title": "Reshape the Matrix",
+  "difficulty": "Easy",
+  "link": "https://leetcode.com/problems/reshape-the-matrix/",
+  "tags": [
+    "array",
+    "matrix",
+    "simulation"
+  ]
+}
