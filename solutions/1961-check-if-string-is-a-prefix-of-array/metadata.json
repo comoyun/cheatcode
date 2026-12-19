@@ -1,0 +1,11 @@
+{
+  "id": 2093,
+  "title": "Check If String Is a Prefix of Array",
+  "difficulty": "Easy",
+  "link": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+  "tags": [
+    "array",
+    "two-pointers",
+    "string"
+  ]
+}
