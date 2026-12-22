@@ -1,0 +1,11 @@
+{
+  "id": 2227,
+  "title": "Sum of Subarray Ranges",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+  "tags": [
+    "array",
+    "stack",
+    "monotonic-stack"
+  ]
+}
