@@ -1,0 +1,13 @@
+{
+  "id": 3871,
+  "title": "Minimum Deletions for At Most K Distinct Characters",
+  "difficulty": "Easy",
+  "link": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+  "tags": [
+    "hash-table",
+    "string",
+    "greedy",
+    "sorting",
+    "counting"
+  ]
+}
