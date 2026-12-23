@@ -1,0 +1,11 @@
+{
+  "id": 2340,
+  "title": "Total Appeal of A String",
+  "difficulty": "Hard",
+  "link": "https://leetcode.com/problems/total-appeal-of-a-string/",
+  "tags": [
+    "hash-table",
+    "string",
+    "dynamic-programming"
+  ]
+}
