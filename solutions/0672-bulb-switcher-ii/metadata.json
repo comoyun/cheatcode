@@ -1,0 +1,12 @@
+{
+  "id": 672,
+  "title": "Bulb Switcher II",
+  "difficulty": "Medium",
+  "link": "https://leetcode.com/problems/bulb-switcher-ii/",
+  "tags": [
+    "math",
+    "bit-manipulation",
+    "depth-first-search",
+    "breadth-first-search"
+  ]
+}
