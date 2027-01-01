@@ -138,18 +138,6 @@ const createSolutionFiles = (problem, langSlug, folderPath) => {
     const { ext, comment } = langConfig;
     const filePath = path.join(folderPath, `solution.${ext}`);
 
-    const metadata = {
-        id: +problem.questionId,
-        title: problem.title,
-        difficulty: problem.difficulty,
-        link: `https://leetcode.com/problems/${problem.titleSlug}/`,
-        tags: problem.topicTags.map(tag => tag.slug),
-    };
-    writeFile(
-        path.join(folderPath, 'metadata.json'),
-        JSON.stringify(metadata, null, 2)
-    );
-
     const snippet =
         problem.codeSnippets?.find(s => s.langSlug === langSlug)?.code || '';
     const examples =
